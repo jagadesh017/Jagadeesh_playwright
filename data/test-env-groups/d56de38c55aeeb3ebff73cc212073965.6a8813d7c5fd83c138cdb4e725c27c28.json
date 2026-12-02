@@ -1,1 +1,1 @@
-{"id":"d56de38c55aeeb3ebff73cc212073965.6a8813d7c5fd83c138cdb4e725c27c28","fullName":"tests/login.spec.ts › authenticated tests › search text in input field","name":"search text in input field","status":"passed","testResultsByEnv":{"default":"eee8ed6ae72810e36875e51f58f228e0"}}
+{"id":"d56de38c55aeeb3ebff73cc212073965.6a8813d7c5fd83c138cdb4e725c27c28","fullName":"tests/login.spec.ts › authenticated tests › search text in input field","name":"search text in input field","status":"failed","testResultsByEnv":{"default":"6301c9bc64a84b176eabd74e0ef8a6e5"}}
