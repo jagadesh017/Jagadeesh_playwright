@@ -1,0 +1,22 @@
+{
+  "name": "playwright_login",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "pretest": "rm -rf allure-results allure-report",
+    "test": "npx playwright test",
+    "allure:serve": "npx allure serve allure-results"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.20.2",
+    "allure": "^3.33.0",
+    "allure-playwright": "^3.15.0",
+    "dotenv": "^17.4.2"
+  }
+}
