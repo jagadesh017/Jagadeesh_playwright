@@ -9,10 +9,11 @@ export class LoginPage {
        this.page = page;
        this.forgotLink = page.locator("a.forgot-password-link").first();
        this.register = page.locator("a.btn1");
+
    }
 
    async navigateToHomePage() {
-       await this.page.goto("https://rahulshettyacademy.com/client/#/auth/login", { waitUntil: 'domcontentloaded' });
+       await this.page.goto(process.env.BASE_URL!, { waitUntil: 'domcontentloaded' });
    }
 
    async printTitleOfThePage() {

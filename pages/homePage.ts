@@ -10,6 +10,7 @@ export class HomePage {
     this.navLinks = page.locator('ul li button, .custom-nav button');
     this.addToCartButton = page.getByRole('button', { name: ' Add To Cart' }).nth(1);
     this.cartIcon = page.getByRole('button', { name: '   Cart' });
+    this.searchInput = page.getByPlaceholder('search');
     }
 
   async getNavigationLinksText(): Promise<string[]> {
@@ -38,5 +39,14 @@ async clickOnDeviceAddToCart() {
   // 3. Perform the click event action
   await this.addToCartButton.click();
 }
+async searchForText(text: string) {
+  await this.searchInput.nth(1).fill(text);
+}
+async clickProductByName(productName: string) {
 
+  const productLocator = this.page.locator(`.card-body:has-text("${productName}")`);
+  await productLocator.waitFor({ state: 'visible', timeout: 5000 });
+  await productLocator.click();
+
+}
 }

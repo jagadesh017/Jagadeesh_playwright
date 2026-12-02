@@ -1,5 +1,8 @@
 import { defineConfig } from '@playwright/test';
+import dotenv from 'dotenv';
+import path from 'path';
 
+dotenv.config({ path: path.resolve(__dirname, '.env.e2e') });
 export default defineConfig({
   reporter: [
     ['html', { open: process.env.CI ? 'never' : 'always' }],
@@ -8,6 +11,7 @@ export default defineConfig({
     ['allure-playwright', { resultsDir: 'allure-results' }]
   ],
   use: {
+       baseURL: process.env.BASE_URL,
     trace: 'on',
   },
 
