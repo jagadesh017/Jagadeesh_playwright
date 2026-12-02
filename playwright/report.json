@@ -137,7 +137,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 3798,
+                      "duration": 3883,
                       "error": {
                         "message": "Error: locator.waitFor: InvalidSelectorError: Error while parsing selector `heading', { name: 'ZARA COAT' }` - unexpected symbol \"'\" at position 7\n    at syntaxError (<anonymous>:2048:11)\n    at parseAttributeSelector (<anonymous>:2197:5)\n    at Object.queryAll (<anonymous>:5430:22)\n    at InjectedScript._queryEngineAll (<anonymous>:7059:49)\n    at InjectedScript.querySelectorAll (<anonymous>:7046:30)\n    at eval (eval at evaluate (:311:30), <anonymous>:2:42)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\nCall log:\n\u001b[2m  - waiting for internal:role=heading', { name: 'ZARA COAT' } to be visible\u001b[22m\n",
                         "stack": "Error: locator.waitFor: InvalidSelectorError: Error while parsing selector `heading', { name: 'ZARA COAT' }` - unexpected symbol \"'\" at position 7\n    at syntaxError (<anonymous>:2048:11)\n    at parseAttributeSelector (<anonymous>:2197:5)\n    at Object.queryAll (<anonymous>:5430:22)\n    at InjectedScript._queryEngineAll (<anonymous>:7059:49)\n    at InjectedScript.querySelectorAll (<anonymous>:7046:30)\n    at eval (eval at evaluate (:311:30), <anonymous>:2:42)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\nCall log:\n\u001b[2m  - waiting for internal:role=heading', { name: 'ZARA COAT' } to be visible\u001b[22m\n\n    at syntaxError (<anonymous>:2048:11)\n    at parseAttributeSelector (<anonymous>:2197:5)\n    at Object.queryAll (<anonymous>:5430:22)\n    at InjectedScript._queryEngineAll (<anonymous>:7059:49)\n    at InjectedScript.querySelectorAll (<anonymous>:7046:30)\n    at eval (eval at evaluate (:311:30), <anonymous>:2:42)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at CartPage.verifyAddedDeviceInCart (/Users/jagadeesh/playwright_login/pages/cartPage.ts:14:23)\n    at /Users/jagadeesh/playwright_login/tests/cart.spec.ts:12:24",
@@ -164,7 +164,7 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-02T10:32:12.103Z",
+                      "startTime": "2026-12-02T10:44:25.920Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -198,7 +198,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 2,
                       "status": "failed",
-                      "duration": 3326,
+                      "duration": 3245,
                       "error": {
                         "message": "Error: locator.waitFor: InvalidSelectorError: Error while parsing selector `heading', { name: 'ZARA COAT' }` - unexpected symbol \"'\" at position 7\n    at syntaxError (<anonymous>:2048:11)\n    at parseAttributeSelector (<anonymous>:2197:5)\n    at Object.queryAll (<anonymous>:5430:22)\n    at InjectedScript._queryEngineAll (<anonymous>:7059:49)\n    at InjectedScript.querySelectorAll (<anonymous>:7046:30)\n    at eval (eval at evaluate (:311:30), <anonymous>:2:42)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\nCall log:\n\u001b[2m  - waiting for internal:role=heading', { name: 'ZARA COAT' } to be visible\u001b[22m\n",
                         "stack": "Error: locator.waitFor: InvalidSelectorError: Error while parsing selector `heading', { name: 'ZARA COAT' }` - unexpected symbol \"'\" at position 7\n    at syntaxError (<anonymous>:2048:11)\n    at parseAttributeSelector (<anonymous>:2197:5)\n    at Object.queryAll (<anonymous>:5430:22)\n    at InjectedScript._queryEngineAll (<anonymous>:7059:49)\n    at InjectedScript.querySelectorAll (<anonymous>:7046:30)\n    at eval (eval at evaluate (:311:30), <anonymous>:2:42)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\nCall log:\n\u001b[2m  - waiting for internal:role=heading', { name: 'ZARA COAT' } to be visible\u001b[22m\n\n    at syntaxError (<anonymous>:2048:11)\n    at parseAttributeSelector (<anonymous>:2197:5)\n    at Object.queryAll (<anonymous>:5430:22)\n    at InjectedScript._queryEngineAll (<anonymous>:7059:49)\n    at InjectedScript.querySelectorAll (<anonymous>:7046:30)\n    at eval (eval at evaluate (:311:30), <anonymous>:2:42)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at CartPage.verifyAddedDeviceInCart (/Users/jagadeesh/playwright_login/pages/cartPage.ts:14:23)\n    at /Users/jagadeesh/playwright_login/tests/cart.spec.ts:12:24",
@@ -220,12 +220,12 @@
                       ],
                       "stdout": [
                         {
-                          "text": "links are :HOME,ORDERS,CART,SIGN OUT\n"
+                          "text": "links are :HOME,ORDERS,CART 1,SIGN OUT\n"
                         }
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-02T10:32:12.095Z",
+                      "startTime": "2026-12-02T10:44:25.920Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -287,12 +287,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 1710,
+                      "duration": 1975,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-02T10:32:12.107Z",
+                      "startTime": "2026-12-02T10:44:25.913Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -316,12 +316,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 3,
                       "status": "passed",
-                      "duration": 1158,
+                      "duration": 1960,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-02T10:32:12.102Z",
+                      "startTime": "2026-12-02T10:44:25.913Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -364,7 +364,7 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 1152,
+                      "duration": 1711,
                       "errors": [],
                       "stdout": [
                         {
@@ -373,7 +373,7 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-02T10:32:15.114Z",
+                      "startTime": "2026-12-02T10:44:28.167Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -397,16 +397,16 @@
                       "workerIndex": 3,
                       "parallelIndex": 3,
                       "status": "passed",
-                      "duration": 2030,
+                      "duration": 1797,
                       "errors": [],
                       "stdout": [
                         {
-                          "text": "links are :HOME,ORDERS,CART,SIGN OUT\n"
+                          "text": "links are :HOME,ORDERS,CART 1,SIGN OUT\n"
                         }
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-02T10:32:14.543Z",
+                      "startTime": "2026-12-02T10:44:28.165Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -432,8 +432,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-02T10:32:11.876Z",
-    "duration": 5456.067,
+    "startTime": "2026-12-02T10:44:25.716Z",
+    "duration": 4466.55,
     "expected": 4,
     "skipped": 0,
     "unexpected": 2,

@@ -2,7 +2,7 @@ import { defineConfig } from '@playwright/test';
 
 export default defineConfig({
   reporter: [
-    ['html', { open: 'always' }],
+    ['html', { open: process.env.CI ? 'never' : 'always' }],
     ['json', { outputFile: 'playwright/report.json' }],
     ['list'],
     ['allure-playwright', { resultsDir: 'allure-results' }]
