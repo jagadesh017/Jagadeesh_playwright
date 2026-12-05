@@ -1,0 +1,2 @@
+Alert message is: Hello , share this practice page and share your knowledge
+options are :Top,Reload

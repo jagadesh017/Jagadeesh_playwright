@@ -13,14 +13,6 @@ export class HomePage {
     this.searchInput = page.getByPlaceholder('search');
     }
 
-  async getNavigationLinksText(): Promise<string[]> {
-    await this.navLinks.first().waitFor({ state: 'visible' });
-
-    const rawTexts = await this.navLinks.allTextContents();
-
-    return rawTexts.map(text => text.trim().toUpperCase());
-  }
-
 async clickOnCartIcon() {
   // 1. Ensure the element is fully drawn and visible on the page viewport
   await this.cartIcon.waitFor({ state: 'visible', timeout: 5000 });

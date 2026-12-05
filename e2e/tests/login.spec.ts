@@ -5,7 +5,6 @@ import { HomePage } from '../pages/homePage';
 // 1. UNAUTHENTICATED TESTS (Logged-Out State)
 // ==========================================
 test.describe('unauthenticated tests', () => {
-    // Clear cookies for public page testing
     test.use({ storageState: { cookies: [], origins: [] } });
 
     test("test login page fn", async ({ loginPage }, testInfo) => {
@@ -31,7 +30,7 @@ test.describe('unauthenticated tests', () => {
 test.describe('authenticated tests', () => {
     test.use({ storageState: 'playwright/.auth/user.json' });
 
-    test.only('search text in input field', async ({ superUser }, testInfo) => {
+    test('search text in input field', async ({ superUser }, testInfo) => {
         testInfo.annotations.push({
             type: 'Manual test cases',
             description: `

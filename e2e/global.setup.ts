@@ -9,9 +9,9 @@ const adminAuthFile = path.resolve(__dirname, '../playwright/.auth/admin.json');
 setup('authenticate standard user', async ({ page }) => {
     await performLogin(
         page,
-        process.env.emailId!,
-        process.env.password!,
-        process.env.baseUrl!,
+        process.env.EMAIL_ID!,
+        process.env.PASSWORD!,
+        process.env.BASE_URL!,
         userAuthFile
     );
 });

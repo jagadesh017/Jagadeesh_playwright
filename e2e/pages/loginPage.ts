@@ -8,7 +8,7 @@ export class LoginPage {
    constructor(page: Page) {
        this.page = page;
        this.forgotLink = page.locator("a.forgot-password-link").first();
-       this.register = page.locator("a.btn1");
+       this.register = page.getByText('Register').first();
 
    }
 

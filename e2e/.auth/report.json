@@ -1,0 +1,195 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/jagadeesh/playwright_login/node_modules/.bin/playwright",
+      "test",
+      "tests/cart.spec.ts",
+      "--project=admin-tests",
+      "--headed"
+    ],
+    "configFile": "/Users/jagadeesh/playwright_login/playwright.config.ts",
+    "rootDir": "/Users/jagadeesh/playwright_login",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/jagadeesh/playwright_login/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "/Users/jagadeesh/playwright_login",
+        "testIgnore": [],
+        "testMatch": [
+          "/auth\\.setup\\.ts/"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/jagadeesh/playwright_login/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "standard-user-tests",
+        "name": "standard-user-tests",
+        "testDir": "/Users/jagadeesh/playwright_login",
+        "testIgnore": [],
+        "testMatch": [
+          "/.*\\.spec\\.ts/"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/jagadeesh/playwright_login/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "admin-tests",
+        "name": "admin-tests",
+        "testDir": "/Users/jagadeesh/playwright_login",
+        "testIgnore": [],
+        "testMatch": [
+          "/.*\\.spec\\.ts/"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "open": "always"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "playwright/report.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "/Users/jagadeesh/playwright_login/node_modules/allure-playwright/dist/cjs/index.js",
+        {
+          "resultsDir": "allure-results"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests/cart.spec.ts",
+      "file": "tests/cart.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "authenticated tests",
+          "file": "tests/cart.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "added product to cart and validate same product in cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "Manual test cases",
+                      "description": "\n\n            S.No | Description | Expected Result\n            1 | Navigate to home page | Home page should be displayed\n            2 | Add Zara coat 3 to cart | Product should be added to cart\n            3 | Click on cart icon | Cart page should be displayed\n            4 | Validate the product in cart | Product should be same as added product\n        "
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "admin-tests",
+                  "projectName": "admin-tests",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8465,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "textValue is :ZARA COAT 3\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T14:16:50.847Z",
+                      "annotations": [
+                        {
+                          "type": "Manual test cases",
+                          "description": "\n\n            S.No | Description | Expected Result\n            1 | Navigate to home page | Home page should be displayed\n            2 | Add Zara coat 3 to cart | Product should be added to cart\n            3 | Click on cart icon | Cart page should be displayed\n            4 | Validate the product in cart | Product should be same as added product\n        "
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/jagadeesh/playwright_login/test-results/tests-cart-authenticated-t-9c910-lidate-same-product-in-cart-admin-tests/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e04cdee13064fc202b2f-d61ef0d99f8cab5b8bda",
+              "file": "tests/cart.spec.ts",
+              "line": 25,
+              "column": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T14:16:50.652Z",
+    "duration": 9347.722,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
