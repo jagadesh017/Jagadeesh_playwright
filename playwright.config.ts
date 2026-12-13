@@ -2,23 +2,40 @@ import { defineConfig } from '@playwright/test';
 import dotenv from 'dotenv';
 import path from 'path';
 
-//dotenv.config({ path: path.resolve(__dirname, '../.env.e2e') });
-dotenv.config({ path: path.resolve(__dirname, '.env.e2e.practice') });
-
+const currentEnv = process.env.TEST_ENV || 'practice';
+dotenv.config({ path: path.resolve(__dirname, `.env.e2e${.practice}`) });
 
 export default defineConfig({
-  reporter: [
-    ['html', { open: process.env.CI ? 'never' : 'off' }],
-    ['json', { outputFile: 'playwright/report.json' }],
-    ['list'],
-    ['allure-playwright', { resultsDir: 'allure-results' }]
-  ],
+        workers: 4,
+        parallel: true,
   use: {
        baseURL: process.env.BASE_URL! || 'https://rahulshettyacademy.com/client/#/auth/login',
     trace: 'on',
-    workers: 4,
-    parallel: true,
+    headless: false,
+
   },
+reporter: [
+    ['list', { printSteps: true }],
+
+    ['html', { outputFolder: 'playwright-report', open: 'opens' }],
+
+    ['json', { outputFile: 'test-results/report.json' }],
+
+    [
+      'allure-playwright',
+      {
+        resultsDir: 'allure-results',
+        detail: true,
+        suiteTitle: true,
+        environmentInfo: {
+          NodeVersion: process.version,
+          Environment: process.env.TEST_ENV,
+          BaseURL: process.env.BASE_URL,
+        },
+      },
+    ],
+...(process.env.CI ? [['github'] as const] : []),
+  ],
 
   projects: [
     {
